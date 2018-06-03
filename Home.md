@@ -1,7 +1,7 @@
 # Welcome to the leetcodeSolutions wiki!
 
-# ### 226. Invert Binary Tree
-### class Solution {
+## 226. Invert Binary Tree
+##  class Solution {
 ###     public TreeNode invertTree(TreeNode root) {
 ###         invert(root);
 ###         return root;
@@ -21,7 +21,7 @@
 ###     }
 ### }
 
-### class Solution {
+##  class Solution {
 ###     public TreeNode invertTree(TreeNode root) {
 ###         if(root == null) return null;
 ###         LinkedList<TreeNode> queue = new LinkedList<>();
