@@ -21,3 +21,23 @@ class Solution {
     }
 }
 
+class Solution {
+    public TreeNode invertTree(TreeNode root) {
+        if(root == null) return null;
+        LinkedList<TreeNode> queue = new LinkedList<>();
+        queue.add(root);
+        while(!queue.isEmpty()){
+            TreeNode t = queue.poll();
+            if(t.left != null){
+                queue.add(t.left);
+            }
+            if(t.right != null){
+                queue.add(t.right);
+            }
+            TreeNode temp = t.left;
+            t.left = t.right;
+            t.right = temp;
+        }
+        return root;
+    }
+}
